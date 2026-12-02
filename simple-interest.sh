@@ -1,4 +1,4 @@
-#!/bin/bash
+s#!/bin/bash
 
 # Simple Interest Calculator
 # Formula: SI = (P * R * T) / 100
